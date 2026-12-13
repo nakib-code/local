@@ -1,0 +1,38 @@
+# Dependency directories
+node_modules/
+
+*.pem
+ec2-instances.pemfile/
+.env
+.env.*
+
+# Build/Dist directories
+dist/
+.expo/
+web-build/
+
+# IDE/Config files
+.vscode/
+.claude/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+
+
+
+notes.md
+# Android build artifacts
+*.apk
